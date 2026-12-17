@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'dart:math';
 
-import 'package:flutter/cupertino.dart' show CupertinoTextField;
+import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoTextField;
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 typedef OnDone = void Function(String text);
@@ -147,35 +147,35 @@ class PinCodeTextField extends StatefulWidget {
 
   const PinCodeTextField({
     Key? key,
-    this.isCupertino: false,
-    this.maxLength: 4,
-    this.allowShadowInHighlightItemOnly: false,
+    this.isCupertino = false,
+    this.maxLength = 4,
+    this.allowShadowInHighlightItemOnly = false,
     this.controller,
-    this.hideCharacter: false,
-    this.highlight: false,
-    this.highlightAnimation: false,
-    this.highlightAnimationBeginColor: Colors.white,
-    this.highlightAnimationEndColor: Colors.black,
+    this.hideCharacter = false,
+    this.highlight = false,
+    this.highlightAnimation = false,
+    this.highlightAnimationBeginColor = Colors.white,
+    this.highlightAnimationEndColor = Colors.black,
     this.highlightAnimationDuration,
-    this.highlightColor: Colors.black,
+    this.highlightColor = Colors.black,
     this.pinBoxDecoration,
-    this.maskCharacter: "\u25CF",
-    this.pinBoxWidth: 70.0,
-    this.pinBoxHeight: 70.0,
+    this.maskCharacter = "\u25CF",
+    this.pinBoxWidth = 70.0,
+    this.pinBoxHeight = 70.0,
     this.pinTextStyle,
     this.onDone,
-    this.defaultBorderColor: Colors.black,
-    this.hasTextBorderColor: Colors.black,
+    this.defaultBorderColor = Colors.black,
+    this.hasTextBorderColor = Colors.black,
     this.pinTextAnimatedSwitcherTransition,
-    this.pinTextAnimatedSwitcherDuration: const Duration(),
-    this.hasError: false,
-    this.errorBorderColor: Colors.red,
+    this.pinTextAnimatedSwitcherDuration = const Duration(),
+    this.hasError = false,
+    this.errorBorderColor = Colors.red,
     this.onTextChanged,
-    this.autofocus: false,
+    this.autofocus = false,
     this.focusNode,
-    this.wrapAlignment: WrapAlignment.start,
-    this.textDirection: TextDirection.ltr,
-    this.keyboardType: TextInputType.number,
+    this.wrapAlignment = WrapAlignment.start,
+    this.textDirection = TextDirection.ltr,
+    this.keyboardType = TextInputType.number,
     this.pinBoxOuterPadding = const EdgeInsets.symmetric(horizontal: 4.0),
     this.pinBoxColor = Colors.transparent,
     this.highlightPinBoxColor,
