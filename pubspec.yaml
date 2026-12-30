@@ -1,15 +1,18 @@
 name: pin_code_text_field
 description: A beautiful and highly customisable Flutter widget for entering pin code. Suitable for use cases such as login and OTP.
-version: 1.7.3
+version: 2.0.0
 author: Liew Jun Tung <liewjuntung@gmail.com>
 homepage: https://github.com/LiewJunTung/Pin-Code-Text-Field
 
 environment:
-  sdk: ">=2.17.0 <3.0.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  cupertino_ui: ^1.1.7
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:
